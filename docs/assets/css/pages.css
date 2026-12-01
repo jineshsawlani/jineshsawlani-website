@@ -435,6 +435,10 @@ select.is-invalid {
     object-position: 30% center;
 }
 
+.philosophy-page .hero-media img {
+    object-position: 30% 0%;
+}
+
 .is-hidden {
     display: none !important;
 }
